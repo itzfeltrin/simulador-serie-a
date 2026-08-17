@@ -3885,6 +3885,36 @@
       "dateTime": "2026-12-02T18:00:00+00:00"
     }
   ],
+  "zones": [
+    {
+      "key": "cl",
+      "label": "Copa Libertadores",
+      "type": "qualification",
+      "from": 1,
+      "to": 4
+    },
+    {
+      "key": "clq",
+      "label": "Copa Libertadores Qualification",
+      "type": "qualification",
+      "from": 5,
+      "to": 5
+    },
+    {
+      "key": "el",
+      "label": "Copa Sudamericana",
+      "type": "qualification",
+      "from": 6,
+      "to": 11
+    },
+    {
+      "key": "rel",
+      "label": "Relegation",
+      "type": "relegation",
+      "from": 17,
+      "to": 20
+    }
+  ],
   "source": {
     "provider": "bzzoiro",
     "url": "https://sports.bzzoiro.com/api/v2/",

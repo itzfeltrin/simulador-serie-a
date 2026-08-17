@@ -1,4 +1,4 @@
-export function StandingsTable({ standings, compare }) {
+export function StandingsTable({ standings, compare, zones }) {
   return (
     <table className="standings">
       <thead>
@@ -20,7 +20,7 @@ export function StandingsTable({ standings, compare }) {
           const position = index + 1;
           const real = compare?.byId[team.id];
           return (
-            <tr key={team.id} className={zoneClass(index)}>
+            <tr key={team.id} className={zoneClass(position, zones)}>
               <td className="col-pos">
                 {position}
                 <Diff simValue={position} realValue={real?.position} invert />
@@ -83,10 +83,9 @@ function Diff({ simValue, realValue, invert = false }) {
   );
 }
 
-function zoneClass(index) {
-  if (index < 4) return 'zone-libertadores';
-  if (index < 6) return 'zone-libertadores-pre';
-  if (index < 12) return 'zone-sula';
-  if (index > 15) return 'zone-rebaixamento';
-  return '';
+// `zones` vem da API (season.zones), com os ranges de posição reais da
+// competição — nada de cortes chutados aqui.
+function zoneClass(position, zones) {
+  const zone = zones?.find((z) => position >= z.from && position <= z.to);
+  return zone ? `zone-${zone.key}` : '';
 }

@@ -57,6 +57,14 @@ const seasonId = league.current_season.id;
 console.log(`Liga: ${league.name} (id ${league.id}), temporada ${league.current_season.name} (id ${seasonId})`);
 
 const events = await apiAllPages(`/events/?league_id=${league.id}&season_id=${seasonId}&limit=200`);
+const standingsData = await api(`/leagues/${league.id}/standings/?season_id=${seasonId}`);
+const zones = (standingsData.zones || []).map((z) => ({
+  key: z.key,
+  label: z.label,
+  type: z.type,
+  from: z.from,
+  to: z.to,
+}));
 
 const teamNameById = new Map();
 for (const e of events) {
@@ -100,6 +108,7 @@ writeFileSync(
       currentRound,
       totalRounds,
       matches,
+      zones,
       source: {
         provider: 'bzzoiro',
         url: 'https://sports.bzzoiro.com/api/v2/',

@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from 'react';
 import { useRouter } from 'next/navigation';
+import Link from 'next/link';
 import { usePredictions } from '../hooks/usePredictions';
 import { computeRealStandings, computeSimulatedStandings } from '../lib/standings';
 import { StandingsTable } from './StandingsTable';
@@ -58,6 +59,7 @@ export function SimulatorApp({ season, initialPredictions, userEmail }) {
           </div>
           <div className="user-bar">
             <span>{userEmail}</span>
+            <Link href="/leaderboard">Ranking</Link>
             <button type="button" onClick={handleLogout}>
               Sair
             </button>
@@ -92,24 +94,15 @@ export function SimulatorApp({ season, initialPredictions, userEmail }) {
             </div>
           </div>
           <div className="standings-wrap">
-            <StandingsTable standings={standings} compare={compare} />
+            <StandingsTable standings={standings} compare={compare} zones={season.zones} />
           </div>
           <div className="legend">
-            <span>
-              <span className="swatch" style={{ background: 'var(--zone-liber)' }} /> Libertadores
-              (fase de grupos)
-            </span>
-            <span>
-              <span className="swatch" style={{ background: 'var(--zone-liber-pre)' }} />{' '}
-              Libertadores (pré-libertadores)
-            </span>
-            <span>
-              <span className="swatch" style={{ background: 'var(--zone-sula)' }} /> Sul-Americana
-            </span>
-            <span>
-              <span className="swatch" style={{ background: 'var(--zone-rebaixamento)' }} />{' '}
-              Rebaixamento
-            </span>
+            {season.zones?.map((zone) => (
+              <span key={zone.key}>
+                <span className="swatch" style={{ background: `var(--zone-${zone.key})` }} />{' '}
+                {zone.label}
+              </span>
+            ))}
           </div>
         </section>
 
