@@ -1,0 +1,3894 @@
+{
+  "teams": [
+    {
+      "id": "vasco-da-gama",
+      "name": "Vasco da Gama"
+    },
+    {
+      "id": "vitoria",
+      "name": "Vitória"
+    },
+    {
+      "id": "santos",
+      "name": "Santos"
+    },
+    {
+      "id": "botafogo",
+      "name": "Botafogo"
+    },
+    {
+      "id": "remo",
+      "name": "Remo"
+    },
+    {
+      "id": "corinthians",
+      "name": "Corinthians"
+    },
+    {
+      "id": "red-bull-bragantino",
+      "name": "Red Bull Bragantino"
+    },
+    {
+      "id": "fluminense",
+      "name": "Fluminense"
+    },
+    {
+      "id": "palmeiras",
+      "name": "Palmeiras"
+    },
+    {
+      "id": "coritiba",
+      "name": "Coritiba"
+    },
+    {
+      "id": "gremio",
+      "name": "Grêmio"
+    },
+    {
+      "id": "mirassol",
+      "name": "Mirassol"
+    },
+    {
+      "id": "flamengo",
+      "name": "Flamengo"
+    },
+    {
+      "id": "chapecoense",
+      "name": "Chapecoense"
+    },
+    {
+      "id": "cruzeiro",
+      "name": "Cruzeiro"
+    },
+    {
+      "id": "internacional",
+      "name": "Internacional"
+    },
+    {
+      "id": "bahia",
+      "name": "Bahia"
+    },
+    {
+      "id": "atletico-mineiro",
+      "name": "Atlético Mineiro"
+    },
+    {
+      "id": "athletico",
+      "name": "Athletico"
+    },
+    {
+      "id": "sao-paulo",
+      "name": "São Paulo"
+    }
+  ],
+  "currentRound": 24,
+  "totalRounds": 38,
+  "matches": [
+    {
+      "round": 1,
+      "home": "vitoria",
+      "away": "remo",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-01-28T22:00:00+00:00"
+    },
+    {
+      "round": 1,
+      "home": "internacional",
+      "away": "athletico",
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-01-28T22:00:00+00:00"
+    },
+    {
+      "round": 1,
+      "home": "coritiba",
+      "away": "red-bull-bragantino",
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-01-28T22:00:00+00:00"
+    },
+    {
+      "round": 1,
+      "home": "atletico-mineiro",
+      "away": "palmeiras",
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-01-28T22:00:00+00:00"
+    },
+    {
+      "round": 1,
+      "home": "fluminense",
+      "away": "gremio",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-01-28T22:30:00+00:00"
+    },
+    {
+      "round": 1,
+      "home": "corinthians",
+      "away": "bahia",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-01-28T23:00:00+00:00"
+    },
+    {
+      "round": 1,
+      "home": "chapecoense",
+      "away": "santos",
+      "homeGoals": 4,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-01-28T23:00:00+00:00"
+    },
+    {
+      "round": 1,
+      "home": "sao-paulo",
+      "away": "flamengo",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-01-29T00:30:00+00:00"
+    },
+    {
+      "round": 1,
+      "home": "mirassol",
+      "away": "vasco-da-gama",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-01-29T23:00:00+00:00"
+    },
+    {
+      "round": 1,
+      "home": "botafogo",
+      "away": "cruzeiro",
+      "homeGoals": 4,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-01-30T00:30:00+00:00"
+    },
+    {
+      "round": 2,
+      "home": "red-bull-bragantino",
+      "away": "atletico-mineiro",
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-02-04T22:00:00+00:00"
+    },
+    {
+      "round": 2,
+      "home": "flamengo",
+      "away": "internacional",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-02-04T22:00:00+00:00"
+    },
+    {
+      "round": 2,
+      "home": "santos",
+      "away": "sao-paulo",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-02-04T23:00:00+00:00"
+    },
+    {
+      "round": 2,
+      "home": "remo",
+      "away": "mirassol",
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-02-04T23:00:00+00:00"
+    },
+    {
+      "round": 2,
+      "home": "palmeiras",
+      "away": "vitoria",
+      "homeGoals": 5,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-02-05T00:30:00+00:00"
+    },
+    {
+      "round": 2,
+      "home": "gremio",
+      "away": "botafogo",
+      "homeGoals": 5,
+      "awayGoals": 3,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-02-05T00:30:00+00:00"
+    },
+    {
+      "round": 2,
+      "home": "bahia",
+      "away": "fluminense",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-02-05T22:00:00+00:00"
+    },
+    {
+      "round": 2,
+      "home": "vasco-da-gama",
+      "away": "chapecoense",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-02-05T23:00:00+00:00"
+    },
+    {
+      "round": 2,
+      "home": "cruzeiro",
+      "away": "coritiba",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-02-06T00:30:00+00:00"
+    },
+    {
+      "round": 2,
+      "home": "athletico",
+      "away": "corinthians",
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-02-19T22:30:00+00:00"
+    },
+    {
+      "round": 3,
+      "home": "vitoria",
+      "away": "flamengo",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-02-11T00:30:00+00:00"
+    },
+    {
+      "round": 3,
+      "home": "mirassol",
+      "away": "cruzeiro",
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-02-11T22:00:00+00:00"
+    },
+    {
+      "round": 3,
+      "home": "chapecoense",
+      "away": "coritiba",
+      "homeGoals": 3,
+      "awayGoals": 3,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-02-11T22:00:00+00:00"
+    },
+    {
+      "round": 3,
+      "home": "atletico-mineiro",
+      "away": "remo",
+      "homeGoals": 3,
+      "awayGoals": 3,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-02-11T23:00:00+00:00"
+    },
+    {
+      "round": 3,
+      "home": "vasco-da-gama",
+      "away": "bahia",
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-02-12T00:30:00+00:00"
+    },
+    {
+      "round": 3,
+      "home": "sao-paulo",
+      "away": "gremio",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-02-12T00:30:00+00:00"
+    },
+    {
+      "round": 3,
+      "home": "athletico",
+      "away": "santos",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-02-12T22:00:00+00:00"
+    },
+    {
+      "round": 3,
+      "home": "fluminense",
+      "away": "botafogo",
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-02-12T22:30:00+00:00"
+    },
+    {
+      "round": 3,
+      "home": "corinthians",
+      "away": "red-bull-bragantino",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-02-12T23:00:00+00:00"
+    },
+    {
+      "round": 3,
+      "home": "internacional",
+      "away": "palmeiras",
+      "homeGoals": 1,
+      "awayGoals": 3,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-02-13T00:30:00+00:00"
+    },
+    {
+      "round": 4,
+      "home": "flamengo",
+      "away": "mirassol",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "postponed",
+      "dateTime": "2026-02-25T18:00:00+00:00"
+    },
+    {
+      "round": 4,
+      "home": "remo",
+      "away": "internacional",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-02-25T22:00:00+00:00"
+    },
+    {
+      "round": 4,
+      "home": "red-bull-bragantino",
+      "away": "athletico",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-02-25T22:00:00+00:00"
+    },
+    {
+      "round": 4,
+      "home": "coritiba",
+      "away": "sao-paulo",
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-02-25T22:30:00+00:00"
+    },
+    {
+      "round": 4,
+      "home": "cruzeiro",
+      "away": "corinthians",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-02-25T23:00:00+00:00"
+    },
+    {
+      "round": 4,
+      "home": "palmeiras",
+      "away": "fluminense",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-02-26T00:30:00+00:00"
+    },
+    {
+      "round": 4,
+      "home": "gremio",
+      "away": "atletico-mineiro",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-02-26T00:30:00+00:00"
+    },
+    {
+      "round": 4,
+      "home": "santos",
+      "away": "vasco-da-gama",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-02-26T22:00:00+00:00"
+    },
+    {
+      "round": 4,
+      "home": "bahia",
+      "away": "chapecoense",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-07-17T22:30:00+00:00"
+    },
+    {
+      "round": 4,
+      "home": "botafogo",
+      "away": "vitoria",
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-07-23T22:30:00+00:00"
+    },
+    {
+      "round": 5,
+      "home": "mirassol",
+      "away": "santos",
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-03-11T00:30:00+00:00"
+    },
+    {
+      "round": 5,
+      "home": "atletico-mineiro",
+      "away": "internacional",
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-03-11T22:00:00+00:00"
+    },
+    {
+      "round": 5,
+      "home": "bahia",
+      "away": "vitoria",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-03-11T23:00:00+00:00"
+    },
+    {
+      "round": 5,
+      "home": "flamengo",
+      "away": "cruzeiro",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-03-12T00:30:00+00:00"
+    },
+    {
+      "round": 5,
+      "home": "corinthians",
+      "away": "coritiba",
+      "homeGoals": 0,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-03-12T00:30:00+00:00"
+    },
+    {
+      "round": 5,
+      "home": "remo",
+      "away": "fluminense",
+      "homeGoals": 0,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-03-12T22:00:00+00:00"
+    },
+    {
+      "round": 5,
+      "home": "vasco-da-gama",
+      "away": "palmeiras",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-03-12T22:30:00+00:00"
+    },
+    {
+      "round": 5,
+      "home": "sao-paulo",
+      "away": "chapecoense",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-03-12T23:00:00+00:00"
+    },
+    {
+      "round": 5,
+      "home": "gremio",
+      "away": "red-bull-bragantino",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-03-13T00:30:00+00:00"
+    },
+    {
+      "round": 5,
+      "home": "athletico",
+      "away": "botafogo",
+      "homeGoals": 4,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-03-29T22:30:00+00:00"
+    },
+    {
+      "round": 6,
+      "home": "vitoria",
+      "away": "atletico-mineiro",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-03-14T21:30:00+00:00"
+    },
+    {
+      "round": 6,
+      "home": "botafogo",
+      "away": "flamengo",
+      "homeGoals": 0,
+      "awayGoals": 3,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-03-14T23:30:00+00:00"
+    },
+    {
+      "round": 6,
+      "home": "santos",
+      "away": "corinthians",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-03-15T19:00:00+00:00"
+    },
+    {
+      "round": 6,
+      "home": "internacional",
+      "away": "bahia",
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-03-15T19:00:00+00:00"
+    },
+    {
+      "round": 6,
+      "home": "fluminense",
+      "away": "athletico",
+      "homeGoals": 3,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-03-15T19:00:00+00:00"
+    },
+    {
+      "round": 6,
+      "home": "palmeiras",
+      "away": "mirassol",
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-03-15T21:30:00+00:00"
+    },
+    {
+      "round": 6,
+      "home": "coritiba",
+      "away": "remo",
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-03-15T21:30:00+00:00"
+    },
+    {
+      "round": 6,
+      "home": "red-bull-bragantino",
+      "away": "sao-paulo",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-03-15T23:30:00+00:00"
+    },
+    {
+      "round": 6,
+      "home": "cruzeiro",
+      "away": "vasco-da-gama",
+      "homeGoals": 3,
+      "awayGoals": 3,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-03-15T23:30:00+00:00"
+    },
+    {
+      "round": 6,
+      "home": "chapecoense",
+      "away": "gremio",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-03-16T23:00:00+00:00"
+    },
+    {
+      "round": 7,
+      "home": "palmeiras",
+      "away": "botafogo",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-03-18T22:00:00+00:00"
+    },
+    {
+      "round": 7,
+      "home": "bahia",
+      "away": "red-bull-bragantino",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-03-18T22:00:00+00:00"
+    },
+    {
+      "round": 7,
+      "home": "athletico",
+      "away": "cruzeiro",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-03-18T22:30:00+00:00"
+    },
+    {
+      "round": 7,
+      "home": "mirassol",
+      "away": "coritiba",
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-03-18T23:00:00+00:00"
+    },
+    {
+      "round": 7,
+      "home": "atletico-mineiro",
+      "away": "sao-paulo",
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-03-18T23:00:00+00:00"
+    },
+    {
+      "round": 7,
+      "home": "vasco-da-gama",
+      "away": "fluminense",
+      "homeGoals": 3,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-03-19T00:30:00+00:00"
+    },
+    {
+      "round": 7,
+      "home": "santos",
+      "away": "internacional",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-03-19T00:30:00+00:00"
+    },
+    {
+      "round": 7,
+      "home": "gremio",
+      "away": "vitoria",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-03-19T22:00:00+00:00"
+    },
+    {
+      "round": 7,
+      "home": "flamengo",
+      "away": "remo",
+      "homeGoals": 3,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-03-19T23:00:00+00:00"
+    },
+    {
+      "round": 7,
+      "home": "chapecoense",
+      "away": "corinthians",
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-03-20T00:30:00+00:00"
+    },
+    {
+      "round": 8,
+      "home": "red-bull-bragantino",
+      "away": "botafogo",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-03-21T19:00:00+00:00"
+    },
+    {
+      "round": 8,
+      "home": "fluminense",
+      "away": "atletico-mineiro",
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-03-21T21:30:00+00:00"
+    },
+    {
+      "round": 8,
+      "home": "sao-paulo",
+      "away": "palmeiras",
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-03-22T00:00:00+00:00"
+    },
+    {
+      "round": 8,
+      "home": "vasco-da-gama",
+      "away": "gremio",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-03-22T19:00:00+00:00"
+    },
+    {
+      "round": 8,
+      "home": "remo",
+      "away": "bahia",
+      "homeGoals": 4,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-03-22T19:00:00+00:00"
+    },
+    {
+      "round": 8,
+      "home": "cruzeiro",
+      "away": "santos",
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-03-22T19:00:00+00:00"
+    },
+    {
+      "round": 8,
+      "home": "athletico",
+      "away": "coritiba",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-03-22T19:00:00+00:00"
+    },
+    {
+      "round": 8,
+      "home": "vitoria",
+      "away": "mirassol",
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-03-22T21:30:00+00:00"
+    },
+    {
+      "round": 8,
+      "home": "internacional",
+      "away": "chapecoense",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-03-22T21:30:00+00:00"
+    },
+    {
+      "round": 8,
+      "home": "corinthians",
+      "away": "flamengo",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-03-22T23:30:00+00:00"
+    },
+    {
+      "round": 9,
+      "home": "internacional",
+      "away": "sao-paulo",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-01T22:30:00+00:00"
+    },
+    {
+      "round": 9,
+      "home": "botafogo",
+      "away": "mirassol",
+      "homeGoals": 3,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-01T22:30:00+00:00"
+    },
+    {
+      "round": 9,
+      "home": "cruzeiro",
+      "away": "vitoria",
+      "homeGoals": 3,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-01T23:00:00+00:00"
+    },
+    {
+      "round": 9,
+      "home": "bahia",
+      "away": "athletico",
+      "homeGoals": 3,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-01T23:00:00+00:00"
+    },
+    {
+      "round": 9,
+      "home": "coritiba",
+      "away": "vasco-da-gama",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-01T23:30:00+00:00"
+    },
+    {
+      "round": 9,
+      "home": "fluminense",
+      "away": "corinthians",
+      "homeGoals": 3,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-02T00:30:00+00:00"
+    },
+    {
+      "round": 9,
+      "home": "santos",
+      "away": "remo",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-02T22:00:00+00:00"
+    },
+    {
+      "round": 9,
+      "home": "chapecoense",
+      "away": "atletico-mineiro",
+      "homeGoals": 0,
+      "awayGoals": 4,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-02T22:00:00+00:00"
+    },
+    {
+      "round": 9,
+      "home": "red-bull-bragantino",
+      "away": "flamengo",
+      "homeGoals": 3,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-03T00:30:00+00:00"
+    },
+    {
+      "round": 9,
+      "home": "palmeiras",
+      "away": "gremio",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-03T00:30:00+00:00"
+    },
+    {
+      "round": 10,
+      "home": "sao-paulo",
+      "away": "cruzeiro",
+      "homeGoals": 4,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-04T21:30:00+00:00"
+    },
+    {
+      "round": 10,
+      "home": "coritiba",
+      "away": "fluminense",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-04T23:30:00+00:00"
+    },
+    {
+      "round": 10,
+      "home": "vasco-da-gama",
+      "away": "botafogo",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-05T00:00:00+00:00"
+    },
+    {
+      "round": 10,
+      "home": "chapecoense",
+      "away": "vitoria",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-05T19:00:00+00:00"
+    },
+    {
+      "round": 10,
+      "home": "flamengo",
+      "away": "santos",
+      "homeGoals": 3,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-05T20:30:00+00:00"
+    },
+    {
+      "round": 10,
+      "home": "atletico-mineiro",
+      "away": "athletico",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-05T20:30:00+00:00"
+    },
+    {
+      "round": 10,
+      "home": "corinthians",
+      "away": "internacional",
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-05T22:30:00+00:00"
+    },
+    {
+      "round": 10,
+      "home": "bahia",
+      "away": "palmeiras",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-05T22:30:00+00:00"
+    },
+    {
+      "round": 10,
+      "home": "mirassol",
+      "away": "red-bull-bragantino",
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-05T23:00:00+00:00"
+    },
+    {
+      "round": 10,
+      "home": "gremio",
+      "away": "remo",
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-05T23:30:00+00:00"
+    },
+    {
+      "round": 11,
+      "home": "vitoria",
+      "away": "sao-paulo",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-11T19:30:00+00:00"
+    },
+    {
+      "round": 11,
+      "home": "remo",
+      "away": "vasco-da-gama",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-11T19:30:00+00:00"
+    },
+    {
+      "round": 11,
+      "home": "mirassol",
+      "away": "bahia",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-11T21:30:00+00:00"
+    },
+    {
+      "round": 11,
+      "home": "santos",
+      "away": "atletico-mineiro",
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-11T23:00:00+00:00"
+    },
+    {
+      "round": 11,
+      "home": "internacional",
+      "away": "gremio",
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-11T23:30:00+00:00"
+    },
+    {
+      "round": 11,
+      "home": "athletico",
+      "away": "chapecoense",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-12T14:00:00+00:00"
+    },
+    {
+      "round": 11,
+      "home": "botafogo",
+      "away": "coritiba",
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-12T19:00:00+00:00"
+    },
+    {
+      "round": 11,
+      "home": "fluminense",
+      "away": "flamengo",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-12T21:00:00+00:00"
+    },
+    {
+      "round": 11,
+      "home": "cruzeiro",
+      "away": "red-bull-bragantino",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-12T21:30:00+00:00"
+    },
+    {
+      "round": 11,
+      "home": "corinthians",
+      "away": "palmeiras",
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-12T21:30:00+00:00"
+    },
+    {
+      "round": 12,
+      "home": "vasco-da-gama",
+      "away": "sao-paulo",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-18T21:30:00+00:00"
+    },
+    {
+      "round": 12,
+      "home": "chapecoense",
+      "away": "botafogo",
+      "homeGoals": 1,
+      "awayGoals": 4,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-18T21:30:00+00:00"
+    },
+    {
+      "round": 12,
+      "home": "vitoria",
+      "away": "corinthians",
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-18T23:00:00+00:00"
+    },
+    {
+      "round": 12,
+      "home": "cruzeiro",
+      "away": "gremio",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-18T23:30:00+00:00"
+    },
+    {
+      "round": 12,
+      "home": "internacional",
+      "away": "mirassol",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-19T14:00:00+00:00"
+    },
+    {
+      "round": 12,
+      "home": "santos",
+      "away": "fluminense",
+      "homeGoals": 2,
+      "awayGoals": 3,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-19T19:00:00+00:00"
+    },
+    {
+      "round": 12,
+      "home": "coritiba",
+      "away": "atletico-mineiro",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-19T19:00:00+00:00"
+    },
+    {
+      "round": 12,
+      "home": "red-bull-bragantino",
+      "away": "remo",
+      "homeGoals": 4,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-19T21:30:00+00:00"
+    },
+    {
+      "round": 12,
+      "home": "palmeiras",
+      "away": "athletico",
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-19T21:30:00+00:00"
+    },
+    {
+      "round": 12,
+      "home": "flamengo",
+      "away": "bahia",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-19T22:30:00+00:00"
+    },
+    {
+      "round": 13,
+      "home": "remo",
+      "away": "cruzeiro",
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-25T21:30:00+00:00"
+    },
+    {
+      "round": 13,
+      "home": "botafogo",
+      "away": "internacional",
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-25T21:30:00+00:00"
+    },
+    {
+      "round": 13,
+      "home": "bahia",
+      "away": "santos",
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-25T21:30:00+00:00"
+    },
+    {
+      "round": 13,
+      "home": "sao-paulo",
+      "away": "mirassol",
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-26T00:00:00+00:00"
+    },
+    {
+      "round": 13,
+      "home": "gremio",
+      "away": "coritiba",
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-26T19:00:00+00:00"
+    },
+    {
+      "round": 13,
+      "home": "corinthians",
+      "away": "vasco-da-gama",
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-26T19:00:00+00:00"
+    },
+    {
+      "round": 13,
+      "home": "red-bull-bragantino",
+      "away": "palmeiras",
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-26T21:30:00+00:00"
+    },
+    {
+      "round": 13,
+      "home": "athletico",
+      "away": "vitoria",
+      "homeGoals": 3,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-26T21:30:00+00:00"
+    },
+    {
+      "round": 13,
+      "home": "fluminense",
+      "away": "chapecoense",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-26T23:30:00+00:00"
+    },
+    {
+      "round": 13,
+      "home": "atletico-mineiro",
+      "away": "flamengo",
+      "homeGoals": 0,
+      "awayGoals": 4,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-04-26T23:30:00+00:00"
+    },
+    {
+      "round": 14,
+      "home": "botafogo",
+      "away": "remo",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-02T19:00:00+00:00"
+    },
+    {
+      "round": 14,
+      "home": "vitoria",
+      "away": "coritiba",
+      "homeGoals": 4,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-02T21:30:00+00:00"
+    },
+    {
+      "round": 14,
+      "home": "palmeiras",
+      "away": "santos",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-02T21:30:00+00:00"
+    },
+    {
+      "round": 14,
+      "home": "athletico",
+      "away": "gremio",
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-02T23:30:00+00:00"
+    },
+    {
+      "round": 14,
+      "home": "cruzeiro",
+      "away": "atletico-mineiro",
+      "homeGoals": 1,
+      "awayGoals": 3,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-03T00:00:00+00:00"
+    },
+    {
+      "round": 14,
+      "home": "sao-paulo",
+      "away": "bahia",
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-03T19:00:00+00:00"
+    },
+    {
+      "round": 14,
+      "home": "flamengo",
+      "away": "vasco-da-gama",
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-03T19:00:00+00:00"
+    },
+    {
+      "round": 14,
+      "home": "internacional",
+      "away": "fluminense",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-03T21:30:00+00:00"
+    },
+    {
+      "round": 14,
+      "home": "chapecoense",
+      "away": "red-bull-bragantino",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-03T21:30:00+00:00"
+    },
+    {
+      "round": 14,
+      "home": "mirassol",
+      "away": "corinthians",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-03T23:30:00+00:00"
+    },
+    {
+      "round": 15,
+      "home": "coritiba",
+      "away": "internacional",
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-09T19:00:00+00:00"
+    },
+    {
+      "round": 15,
+      "home": "fluminense",
+      "away": "vitoria",
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-09T21:00:00+00:00"
+    },
+    {
+      "round": 15,
+      "home": "bahia",
+      "away": "cruzeiro",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-10T00:00:00+00:00"
+    },
+    {
+      "round": 15,
+      "home": "atletico-mineiro",
+      "away": "botafogo",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-10T19:00:00+00:00"
+    },
+    {
+      "round": 15,
+      "home": "remo",
+      "away": "palmeiras",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-10T20:40:00+00:00"
+    },
+    {
+      "round": 15,
+      "home": "santos",
+      "away": "red-bull-bragantino",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-10T21:30:00+00:00"
+    },
+    {
+      "round": 15,
+      "home": "mirassol",
+      "away": "chapecoense",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-10T21:30:00+00:00"
+    },
+    {
+      "round": 15,
+      "home": "corinthians",
+      "away": "sao-paulo",
+      "homeGoals": 3,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-10T21:30:00+00:00"
+    },
+    {
+      "round": 15,
+      "home": "gremio",
+      "away": "flamengo",
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-10T22:30:00+00:00"
+    },
+    {
+      "round": 15,
+      "home": "vasco-da-gama",
+      "away": "athletico",
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-10T23:30:00+00:00"
+    },
+    {
+      "round": 16,
+      "home": "internacional",
+      "away": "vasco-da-gama",
+      "homeGoals": 4,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-16T21:30:00+00:00"
+    },
+    {
+      "round": 16,
+      "home": "atletico-mineiro",
+      "away": "mirassol",
+      "homeGoals": 3,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-16T21:30:00+00:00"
+    },
+    {
+      "round": 16,
+      "home": "fluminense",
+      "away": "sao-paulo",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-16T22:00:00+00:00"
+    },
+    {
+      "round": 16,
+      "home": "palmeiras",
+      "away": "cruzeiro",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-17T00:00:00+00:00"
+    },
+    {
+      "round": 16,
+      "home": "santos",
+      "away": "coritiba",
+      "homeGoals": 0,
+      "awayGoals": 3,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-17T14:00:00+00:00"
+    },
+    {
+      "round": 16,
+      "home": "botafogo",
+      "away": "corinthians",
+      "homeGoals": 3,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-17T19:00:00+00:00"
+    },
+    {
+      "round": 16,
+      "home": "bahia",
+      "away": "gremio",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-17T19:00:00+00:00"
+    },
+    {
+      "round": 16,
+      "home": "red-bull-bragantino",
+      "away": "vitoria",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-17T21:30:00+00:00"
+    },
+    {
+      "round": 16,
+      "home": "chapecoense",
+      "away": "remo",
+      "homeGoals": 2,
+      "awayGoals": 3,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-17T21:30:00+00:00"
+    },
+    {
+      "round": 16,
+      "home": "athletico",
+      "away": "flamengo",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-17T22:30:00+00:00"
+    },
+    {
+      "round": 17,
+      "home": "vitoria",
+      "away": "internacional",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-23T20:00:00+00:00"
+    },
+    {
+      "round": 17,
+      "home": "sao-paulo",
+      "away": "botafogo",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-23T20:00:00+00:00"
+    },
+    {
+      "round": 17,
+      "home": "mirassol",
+      "away": "fluminense",
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-23T22:00:00+00:00"
+    },
+    {
+      "round": 17,
+      "home": "gremio",
+      "away": "santos",
+      "homeGoals": 3,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-23T22:00:00+00:00"
+    },
+    {
+      "round": 17,
+      "home": "flamengo",
+      "away": "palmeiras",
+      "homeGoals": 0,
+      "awayGoals": 3,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-24T00:00:00+00:00"
+    },
+    {
+      "round": 17,
+      "home": "remo",
+      "away": "athletico",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-24T19:00:00+00:00"
+    },
+    {
+      "round": 17,
+      "home": "cruzeiro",
+      "away": "chapecoense",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-24T19:00:00+00:00"
+    },
+    {
+      "round": 17,
+      "home": "corinthians",
+      "away": "atletico-mineiro",
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-24T21:30:00+00:00"
+    },
+    {
+      "round": 17,
+      "home": "vasco-da-gama",
+      "away": "red-bull-bragantino",
+      "homeGoals": 0,
+      "awayGoals": 3,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-24T23:30:00+00:00"
+    },
+    {
+      "round": 17,
+      "home": "coritiba",
+      "away": "bahia",
+      "homeGoals": 3,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-25T23:00:00+00:00"
+    },
+    {
+      "round": 18,
+      "home": "flamengo",
+      "away": "coritiba",
+      "homeGoals": 3,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-30T19:00:00+00:00"
+    },
+    {
+      "round": 18,
+      "home": "athletico",
+      "away": "mirassol",
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-30T19:00:00+00:00"
+    },
+    {
+      "round": 18,
+      "home": "gremio",
+      "away": "corinthians",
+      "homeGoals": 1,
+      "awayGoals": 3,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-30T20:30:00+00:00"
+    },
+    {
+      "round": 18,
+      "home": "bahia",
+      "away": "botafogo",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-30T20:30:00+00:00"
+    },
+    {
+      "round": 18,
+      "home": "santos",
+      "away": "vitoria",
+      "homeGoals": 3,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-30T23:00:00+00:00"
+    },
+    {
+      "round": 18,
+      "home": "red-bull-bragantino",
+      "away": "internacional",
+      "homeGoals": 3,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-31T14:00:00+00:00"
+    },
+    {
+      "round": 18,
+      "home": "vasco-da-gama",
+      "away": "atletico-mineiro",
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-31T19:00:00+00:00"
+    },
+    {
+      "round": 18,
+      "home": "palmeiras",
+      "away": "chapecoense",
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-31T19:00:00+00:00"
+    },
+    {
+      "round": 18,
+      "home": "remo",
+      "away": "sao-paulo",
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-31T23:30:00+00:00"
+    },
+    {
+      "round": 18,
+      "home": "cruzeiro",
+      "away": "fluminense",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-05-31T23:30:00+00:00"
+    },
+    {
+      "round": 19,
+      "home": "vitoria",
+      "away": "vasco-da-gama",
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-07-16T22:30:00+00:00"
+    },
+    {
+      "round": 19,
+      "home": "botafogo",
+      "away": "santos",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-07-16T22:30:00+00:00"
+    },
+    {
+      "round": 19,
+      "home": "mirassol",
+      "away": "gremio",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-07-17T23:00:00+00:00"
+    },
+    {
+      "round": 19,
+      "home": "fluminense",
+      "away": "red-bull-bragantino",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-07-17T23:00:00+00:00"
+    },
+    {
+      "round": 19,
+      "home": "atletico-mineiro",
+      "away": "bahia",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-07-21T22:30:00+00:00"
+    },
+    {
+      "round": 19,
+      "home": "coritiba",
+      "away": "palmeiras",
+      "homeGoals": 1,
+      "awayGoals": 3,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-07-22T22:30:00+00:00"
+    },
+    {
+      "round": 19,
+      "home": "sao-paulo",
+      "away": "athletico",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-07-23T00:30:00+00:00"
+    },
+    {
+      "round": 19,
+      "home": "internacional",
+      "away": "cruzeiro",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-07-23T00:30:00+00:00"
+    },
+    {
+      "round": 19,
+      "home": "chapecoense",
+      "away": "flamengo",
+      "homeGoals": 0,
+      "awayGoals": 4,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-07-23T00:30:00+00:00"
+    },
+    {
+      "round": 19,
+      "home": "corinthians",
+      "away": "remo",
+      "homeGoals": 3,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-07-23T22:30:00+00:00"
+    },
+    {
+      "round": 20,
+      "home": "santos",
+      "away": "chapecoense",
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-07-25T21:30:00+00:00"
+    },
+    {
+      "round": 20,
+      "home": "athletico",
+      "away": "internacional",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-07-25T21:30:00+00:00"
+    },
+    {
+      "round": 20,
+      "home": "vasco-da-gama",
+      "away": "mirassol",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-07-25T23:30:00+00:00"
+    },
+    {
+      "round": 20,
+      "home": "cruzeiro",
+      "away": "botafogo",
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-07-26T19:00:00+00:00"
+    },
+    {
+      "round": 20,
+      "home": "bahia",
+      "away": "corinthians",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-07-26T19:00:00+00:00"
+    },
+    {
+      "round": 20,
+      "home": "red-bull-bragantino",
+      "away": "coritiba",
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-07-26T21:30:00+00:00"
+    },
+    {
+      "round": 20,
+      "home": "gremio",
+      "away": "fluminense",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-07-26T21:30:00+00:00"
+    },
+    {
+      "round": 20,
+      "home": "flamengo",
+      "away": "sao-paulo",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-07-26T21:30:00+00:00"
+    },
+    {
+      "round": 20,
+      "home": "remo",
+      "away": "vitoria",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-07-26T22:30:00+00:00"
+    },
+    {
+      "round": 20,
+      "home": "palmeiras",
+      "away": "atletico-mineiro",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-07-26T22:30:00+00:00"
+    },
+    {
+      "round": 21,
+      "home": "mirassol",
+      "away": "remo",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-07-29T22:30:00+00:00"
+    },
+    {
+      "round": 21,
+      "home": "internacional",
+      "away": "flamengo",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-07-29T22:30:00+00:00"
+    },
+    {
+      "round": 21,
+      "home": "vitoria",
+      "away": "palmeiras",
+      "homeGoals": 0,
+      "awayGoals": 4,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-07-30T00:30:00+00:00"
+    },
+    {
+      "round": 21,
+      "home": "fluminense",
+      "away": "bahia",
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-07-30T00:30:00+00:00"
+    },
+    {
+      "round": 21,
+      "home": "sao-paulo",
+      "away": "santos",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "postponed",
+      "dateTime": "2026-07-30T18:00:00+00:00"
+    },
+    {
+      "round": 21,
+      "home": "chapecoense",
+      "away": "vasco-da-gama",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "postponed",
+      "dateTime": "2026-07-30T18:00:00+00:00"
+    },
+    {
+      "round": 21,
+      "home": "botafogo",
+      "away": "gremio",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "postponed",
+      "dateTime": "2026-07-30T18:00:00+00:00"
+    },
+    {
+      "round": 21,
+      "home": "atletico-mineiro",
+      "away": "red-bull-bragantino",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "postponed",
+      "dateTime": "2026-07-30T18:00:00+00:00"
+    },
+    {
+      "round": 21,
+      "home": "corinthians",
+      "away": "athletico",
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-07-30T22:30:00+00:00"
+    },
+    {
+      "round": 21,
+      "home": "coritiba",
+      "away": "cruzeiro",
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-07-31T00:30:00+00:00"
+    },
+    {
+      "round": 22,
+      "home": "gremio",
+      "away": "sao-paulo",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-08-08T19:00:00+00:00"
+    },
+    {
+      "round": 22,
+      "home": "remo",
+      "away": "atletico-mineiro",
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-08-08T21:30:00+00:00"
+    },
+    {
+      "round": 22,
+      "home": "coritiba",
+      "away": "chapecoense",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-08-08T23:30:00+00:00"
+    },
+    {
+      "round": 22,
+      "home": "botafogo",
+      "away": "fluminense",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-08-09T00:00:00+00:00"
+    },
+    {
+      "round": 22,
+      "home": "cruzeiro",
+      "away": "mirassol",
+      "homeGoals": 3,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-08-09T14:00:00+00:00"
+    },
+    {
+      "round": 22,
+      "home": "palmeiras",
+      "away": "internacional",
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-08-09T19:00:00+00:00"
+    },
+    {
+      "round": 22,
+      "home": "bahia",
+      "away": "vasco-da-gama",
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-08-09T19:00:00+00:00"
+    },
+    {
+      "round": 22,
+      "home": "santos",
+      "away": "athletico",
+      "homeGoals": 0,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-08-09T21:30:00+00:00"
+    },
+    {
+      "round": 22,
+      "home": "red-bull-bragantino",
+      "away": "corinthians",
+      "homeGoals": 0,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-08-09T21:30:00+00:00"
+    },
+    {
+      "round": 22,
+      "home": "flamengo",
+      "away": "vitoria",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-08-09T22:30:00+00:00"
+    },
+    {
+      "round": 23,
+      "home": "fluminense",
+      "away": "palmeiras",
+      "homeGoals": 3,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-08-15T19:30:00+00:00"
+    },
+    {
+      "round": 23,
+      "home": "athletico",
+      "away": "red-bull-bragantino",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-08-15T21:30:00+00:00"
+    },
+    {
+      "round": 23,
+      "home": "sao-paulo",
+      "away": "coritiba",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-08-16T00:00:00+00:00"
+    },
+    {
+      "round": 23,
+      "home": "chapecoense",
+      "away": "bahia",
+      "homeGoals": 3,
+      "awayGoals": 3,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-08-16T14:00:00+00:00"
+    },
+    {
+      "round": 23,
+      "home": "vasco-da-gama",
+      "away": "santos",
+      "homeGoals": 0,
+      "awayGoals": 3,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-08-16T19:00:00+00:00"
+    },
+    {
+      "round": 23,
+      "home": "atletico-mineiro",
+      "away": "gremio",
+      "homeGoals": 3,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-08-16T19:00:00+00:00"
+    },
+    {
+      "round": 23,
+      "home": "vitoria",
+      "away": "botafogo",
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-08-16T21:30:00+00:00"
+    },
+    {
+      "round": 23,
+      "home": "mirassol",
+      "away": "flamengo",
+      "homeGoals": 1,
+      "awayGoals": 5,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-08-16T21:30:00+00:00"
+    },
+    {
+      "round": 23,
+      "home": "corinthians",
+      "away": "cruzeiro",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "finished": true,
+      "status": "finished",
+      "dateTime": "2026-08-16T22:30:00+00:00"
+    },
+    {
+      "round": 23,
+      "home": "internacional",
+      "away": "remo",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-08-17T23:00:00+00:00"
+    },
+    {
+      "round": 24,
+      "home": "fluminense",
+      "away": "remo",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-08-22T19:00:00+00:00"
+    },
+    {
+      "round": 24,
+      "home": "internacional",
+      "away": "atletico-mineiro",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-08-22T21:30:00+00:00"
+    },
+    {
+      "round": 24,
+      "home": "cruzeiro",
+      "away": "flamengo",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-08-22T23:30:00+00:00"
+    },
+    {
+      "round": 24,
+      "home": "vitoria",
+      "away": "bahia",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-08-23T19:00:00+00:00"
+    },
+    {
+      "round": 24,
+      "home": "red-bull-bragantino",
+      "away": "gremio",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-08-23T19:00:00+00:00"
+    },
+    {
+      "round": 24,
+      "home": "palmeiras",
+      "away": "vasco-da-gama",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-08-23T19:00:00+00:00"
+    },
+    {
+      "round": 24,
+      "home": "santos",
+      "away": "mirassol",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-08-23T21:30:00+00:00"
+    },
+    {
+      "round": 24,
+      "home": "chapecoense",
+      "away": "sao-paulo",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-08-23T21:30:00+00:00"
+    },
+    {
+      "round": 24,
+      "home": "coritiba",
+      "away": "corinthians",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-08-23T22:30:00+00:00"
+    },
+    {
+      "round": 24,
+      "home": "botafogo",
+      "away": "athletico",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-08-24T23:00:00+00:00"
+    },
+    {
+      "round": 25,
+      "home": "atletico-mineiro",
+      "away": "vitoria",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-08-29T21:30:00+00:00"
+    },
+    {
+      "round": 25,
+      "home": "sao-paulo",
+      "away": "red-bull-bragantino",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-08-29T23:00:00+00:00"
+    },
+    {
+      "round": 25,
+      "home": "vasco-da-gama",
+      "away": "cruzeiro",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-08-30T00:20:00+00:00"
+    },
+    {
+      "round": 25,
+      "home": "athletico",
+      "away": "fluminense",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-08-30T14:00:00+00:00"
+    },
+    {
+      "round": 25,
+      "home": "flamengo",
+      "away": "botafogo",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-08-30T19:00:00+00:00"
+    },
+    {
+      "round": 25,
+      "home": "corinthians",
+      "away": "santos",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-08-30T19:00:00+00:00"
+    },
+    {
+      "round": 25,
+      "home": "gremio",
+      "away": "chapecoense",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-08-30T21:30:00+00:00"
+    },
+    {
+      "round": 25,
+      "home": "mirassol",
+      "away": "palmeiras",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-08-30T22:30:00+00:00"
+    },
+    {
+      "round": 25,
+      "home": "bahia",
+      "away": "internacional",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-08-30T22:30:00+00:00"
+    },
+    {
+      "round": 25,
+      "home": "remo",
+      "away": "coritiba",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-08-31T23:00:00+00:00"
+    },
+    {
+      "round": 26,
+      "home": "red-bull-bragantino",
+      "away": "bahia",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-09-05T19:00:00+00:00"
+    },
+    {
+      "round": 26,
+      "home": "sao-paulo",
+      "away": "atletico-mineiro",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-09-05T21:30:00+00:00"
+    },
+    {
+      "round": 26,
+      "home": "coritiba",
+      "away": "mirassol",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-09-05T21:30:00+00:00"
+    },
+    {
+      "round": 26,
+      "home": "fluminense",
+      "away": "vasco-da-gama",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-09-06T00:00:00+00:00"
+    },
+    {
+      "round": 26,
+      "home": "remo",
+      "away": "flamengo",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-09-06T19:00:00+00:00"
+    },
+    {
+      "round": 26,
+      "home": "internacional",
+      "away": "santos",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-09-06T19:00:00+00:00"
+    },
+    {
+      "round": 26,
+      "home": "cruzeiro",
+      "away": "athletico",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-09-06T19:00:00+00:00"
+    },
+    {
+      "round": 26,
+      "home": "botafogo",
+      "away": "palmeiras",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-09-06T21:30:00+00:00"
+    },
+    {
+      "round": 26,
+      "home": "corinthians",
+      "away": "chapecoense",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-09-06T22:30:00+00:00"
+    },
+    {
+      "round": 26,
+      "home": "vitoria",
+      "away": "gremio",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-09-07T23:00:00+00:00"
+    },
+    {
+      "round": 27,
+      "home": "santos",
+      "away": "cruzeiro",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-09-13T18:00:00+00:00"
+    },
+    {
+      "round": 27,
+      "home": "palmeiras",
+      "away": "sao-paulo",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-09-13T18:00:00+00:00"
+    },
+    {
+      "round": 27,
+      "home": "mirassol",
+      "away": "vitoria",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-09-13T18:00:00+00:00"
+    },
+    {
+      "round": 27,
+      "home": "gremio",
+      "away": "vasco-da-gama",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-09-13T18:00:00+00:00"
+    },
+    {
+      "round": 27,
+      "home": "flamengo",
+      "away": "corinthians",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-09-13T18:00:00+00:00"
+    },
+    {
+      "round": 27,
+      "home": "coritiba",
+      "away": "athletico",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-09-13T18:00:00+00:00"
+    },
+    {
+      "round": 27,
+      "home": "chapecoense",
+      "away": "internacional",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-09-13T18:00:00+00:00"
+    },
+    {
+      "round": 27,
+      "home": "botafogo",
+      "away": "red-bull-bragantino",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-09-13T18:00:00+00:00"
+    },
+    {
+      "round": 27,
+      "home": "bahia",
+      "away": "remo",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-09-13T18:00:00+00:00"
+    },
+    {
+      "round": 27,
+      "home": "atletico-mineiro",
+      "away": "fluminense",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-09-13T18:00:00+00:00"
+    },
+    {
+      "round": 28,
+      "home": "vitoria",
+      "away": "cruzeiro",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-09-20T18:00:00+00:00"
+    },
+    {
+      "round": 28,
+      "home": "vasco-da-gama",
+      "away": "coritiba",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-09-20T18:00:00+00:00"
+    },
+    {
+      "round": 28,
+      "home": "sao-paulo",
+      "away": "internacional",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-09-20T18:00:00+00:00"
+    },
+    {
+      "round": 28,
+      "home": "remo",
+      "away": "santos",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-09-20T18:00:00+00:00"
+    },
+    {
+      "round": 28,
+      "home": "mirassol",
+      "away": "botafogo",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-09-20T18:00:00+00:00"
+    },
+    {
+      "round": 28,
+      "home": "gremio",
+      "away": "palmeiras",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-09-20T18:00:00+00:00"
+    },
+    {
+      "round": 28,
+      "home": "flamengo",
+      "away": "red-bull-bragantino",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-09-20T18:00:00+00:00"
+    },
+    {
+      "round": 28,
+      "home": "corinthians",
+      "away": "fluminense",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-09-20T18:00:00+00:00"
+    },
+    {
+      "round": 28,
+      "home": "atletico-mineiro",
+      "away": "chapecoense",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-09-20T18:00:00+00:00"
+    },
+    {
+      "round": 28,
+      "home": "athletico",
+      "away": "bahia",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-09-20T18:00:00+00:00"
+    },
+    {
+      "round": 29,
+      "home": "vitoria",
+      "away": "chapecoense",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-07T18:00:00+00:00"
+    },
+    {
+      "round": 29,
+      "home": "santos",
+      "away": "flamengo",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-07T18:00:00+00:00"
+    },
+    {
+      "round": 29,
+      "home": "remo",
+      "away": "gremio",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-07T18:00:00+00:00"
+    },
+    {
+      "round": 29,
+      "home": "red-bull-bragantino",
+      "away": "mirassol",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-07T18:00:00+00:00"
+    },
+    {
+      "round": 29,
+      "home": "palmeiras",
+      "away": "bahia",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-07T18:00:00+00:00"
+    },
+    {
+      "round": 29,
+      "home": "internacional",
+      "away": "corinthians",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-07T18:00:00+00:00"
+    },
+    {
+      "round": 29,
+      "home": "fluminense",
+      "away": "coritiba",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-07T18:00:00+00:00"
+    },
+    {
+      "round": 29,
+      "home": "cruzeiro",
+      "away": "sao-paulo",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-07T18:00:00+00:00"
+    },
+    {
+      "round": 29,
+      "home": "botafogo",
+      "away": "vasco-da-gama",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-07T18:00:00+00:00"
+    },
+    {
+      "round": 29,
+      "home": "athletico",
+      "away": "atletico-mineiro",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-07T18:00:00+00:00"
+    },
+    {
+      "round": 30,
+      "home": "vasco-da-gama",
+      "away": "remo",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-11T18:00:00+00:00"
+    },
+    {
+      "round": 30,
+      "home": "sao-paulo",
+      "away": "vitoria",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-11T18:00:00+00:00"
+    },
+    {
+      "round": 30,
+      "home": "red-bull-bragantino",
+      "away": "cruzeiro",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-11T18:00:00+00:00"
+    },
+    {
+      "round": 30,
+      "home": "palmeiras",
+      "away": "corinthians",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-11T18:00:00+00:00"
+    },
+    {
+      "round": 30,
+      "home": "gremio",
+      "away": "internacional",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-11T18:00:00+00:00"
+    },
+    {
+      "round": 30,
+      "home": "flamengo",
+      "away": "fluminense",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-11T18:00:00+00:00"
+    },
+    {
+      "round": 30,
+      "home": "coritiba",
+      "away": "botafogo",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-11T18:00:00+00:00"
+    },
+    {
+      "round": 30,
+      "home": "chapecoense",
+      "away": "athletico",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-11T18:00:00+00:00"
+    },
+    {
+      "round": 30,
+      "home": "bahia",
+      "away": "mirassol",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-11T18:00:00+00:00"
+    },
+    {
+      "round": 30,
+      "home": "atletico-mineiro",
+      "away": "santos",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-11T18:00:00+00:00"
+    },
+    {
+      "round": 31,
+      "home": "sao-paulo",
+      "away": "vasco-da-gama",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-18T18:00:00+00:00"
+    },
+    {
+      "round": 31,
+      "home": "remo",
+      "away": "red-bull-bragantino",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-18T18:00:00+00:00"
+    },
+    {
+      "round": 31,
+      "home": "mirassol",
+      "away": "internacional",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-18T18:00:00+00:00"
+    },
+    {
+      "round": 31,
+      "home": "gremio",
+      "away": "cruzeiro",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-18T18:00:00+00:00"
+    },
+    {
+      "round": 31,
+      "home": "fluminense",
+      "away": "santos",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-18T18:00:00+00:00"
+    },
+    {
+      "round": 31,
+      "home": "corinthians",
+      "away": "vitoria",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-18T18:00:00+00:00"
+    },
+    {
+      "round": 31,
+      "home": "botafogo",
+      "away": "chapecoense",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-18T18:00:00+00:00"
+    },
+    {
+      "round": 31,
+      "home": "bahia",
+      "away": "flamengo",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-18T18:00:00+00:00"
+    },
+    {
+      "round": 31,
+      "home": "atletico-mineiro",
+      "away": "coritiba",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-18T18:00:00+00:00"
+    },
+    {
+      "round": 31,
+      "home": "athletico",
+      "away": "palmeiras",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-18T18:00:00+00:00"
+    },
+    {
+      "round": 32,
+      "home": "vitoria",
+      "away": "athletico",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-25T18:00:00+00:00"
+    },
+    {
+      "round": 32,
+      "home": "vasco-da-gama",
+      "away": "corinthians",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-25T18:00:00+00:00"
+    },
+    {
+      "round": 32,
+      "home": "santos",
+      "away": "bahia",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-25T18:00:00+00:00"
+    },
+    {
+      "round": 32,
+      "home": "palmeiras",
+      "away": "red-bull-bragantino",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-25T18:00:00+00:00"
+    },
+    {
+      "round": 32,
+      "home": "mirassol",
+      "away": "sao-paulo",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-25T18:00:00+00:00"
+    },
+    {
+      "round": 32,
+      "home": "internacional",
+      "away": "botafogo",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-25T18:00:00+00:00"
+    },
+    {
+      "round": 32,
+      "home": "flamengo",
+      "away": "atletico-mineiro",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-25T18:00:00+00:00"
+    },
+    {
+      "round": 32,
+      "home": "cruzeiro",
+      "away": "remo",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-25T18:00:00+00:00"
+    },
+    {
+      "round": 32,
+      "home": "coritiba",
+      "away": "gremio",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-25T18:00:00+00:00"
+    },
+    {
+      "round": 32,
+      "home": "chapecoense",
+      "away": "fluminense",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-25T18:00:00+00:00"
+    },
+    {
+      "round": 33,
+      "home": "vasco-da-gama",
+      "away": "flamengo",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-28T18:00:00+00:00"
+    },
+    {
+      "round": 33,
+      "home": "santos",
+      "away": "palmeiras",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-28T18:00:00+00:00"
+    },
+    {
+      "round": 33,
+      "home": "remo",
+      "away": "botafogo",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-28T18:00:00+00:00"
+    },
+    {
+      "round": 33,
+      "home": "red-bull-bragantino",
+      "away": "chapecoense",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-28T18:00:00+00:00"
+    },
+    {
+      "round": 33,
+      "home": "gremio",
+      "away": "athletico",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-28T18:00:00+00:00"
+    },
+    {
+      "round": 33,
+      "home": "fluminense",
+      "away": "internacional",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-28T18:00:00+00:00"
+    },
+    {
+      "round": 33,
+      "home": "coritiba",
+      "away": "vitoria",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-28T18:00:00+00:00"
+    },
+    {
+      "round": 33,
+      "home": "corinthians",
+      "away": "mirassol",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-28T18:00:00+00:00"
+    },
+    {
+      "round": 33,
+      "home": "bahia",
+      "away": "sao-paulo",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-28T18:00:00+00:00"
+    },
+    {
+      "round": 33,
+      "home": "atletico-mineiro",
+      "away": "cruzeiro",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-10-28T18:00:00+00:00"
+    },
+    {
+      "round": 34,
+      "home": "vitoria",
+      "away": "fluminense",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-11-04T18:00:00+00:00"
+    },
+    {
+      "round": 34,
+      "home": "sao-paulo",
+      "away": "corinthians",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-11-04T18:00:00+00:00"
+    },
+    {
+      "round": 34,
+      "home": "red-bull-bragantino",
+      "away": "santos",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-11-04T18:00:00+00:00"
+    },
+    {
+      "round": 34,
+      "home": "palmeiras",
+      "away": "remo",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-11-04T18:00:00+00:00"
+    },
+    {
+      "round": 34,
+      "home": "internacional",
+      "away": "coritiba",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-11-04T18:00:00+00:00"
+    },
+    {
+      "round": 34,
+      "home": "flamengo",
+      "away": "gremio",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-11-04T18:00:00+00:00"
+    },
+    {
+      "round": 34,
+      "home": "cruzeiro",
+      "away": "bahia",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-11-04T18:00:00+00:00"
+    },
+    {
+      "round": 34,
+      "home": "chapecoense",
+      "away": "mirassol",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-11-04T18:00:00+00:00"
+    },
+    {
+      "round": 34,
+      "home": "botafogo",
+      "away": "atletico-mineiro",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-11-04T18:00:00+00:00"
+    },
+    {
+      "round": 34,
+      "home": "athletico",
+      "away": "vasco-da-gama",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-11-04T18:00:00+00:00"
+    },
+    {
+      "round": 35,
+      "home": "vitoria",
+      "away": "red-bull-bragantino",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-11-18T18:00:00+00:00"
+    },
+    {
+      "round": 35,
+      "home": "vasco-da-gama",
+      "away": "internacional",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-11-18T18:00:00+00:00"
+    },
+    {
+      "round": 35,
+      "home": "sao-paulo",
+      "away": "fluminense",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-11-18T18:00:00+00:00"
+    },
+    {
+      "round": 35,
+      "home": "remo",
+      "away": "chapecoense",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-11-18T18:00:00+00:00"
+    },
+    {
+      "round": 35,
+      "home": "mirassol",
+      "away": "atletico-mineiro",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-11-18T18:00:00+00:00"
+    },
+    {
+      "round": 35,
+      "home": "gremio",
+      "away": "bahia",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-11-18T18:00:00+00:00"
+    },
+    {
+      "round": 35,
+      "home": "flamengo",
+      "away": "athletico",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-11-18T18:00:00+00:00"
+    },
+    {
+      "round": 35,
+      "home": "cruzeiro",
+      "away": "palmeiras",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-11-18T18:00:00+00:00"
+    },
+    {
+      "round": 35,
+      "home": "coritiba",
+      "away": "santos",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-11-18T18:00:00+00:00"
+    },
+    {
+      "round": 35,
+      "home": "corinthians",
+      "away": "botafogo",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-11-18T18:00:00+00:00"
+    },
+    {
+      "round": 36,
+      "home": "santos",
+      "away": "gremio",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-11-22T18:00:00+00:00"
+    },
+    {
+      "round": 36,
+      "home": "red-bull-bragantino",
+      "away": "vasco-da-gama",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-11-22T18:00:00+00:00"
+    },
+    {
+      "round": 36,
+      "home": "palmeiras",
+      "away": "flamengo",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-11-22T18:00:00+00:00"
+    },
+    {
+      "round": 36,
+      "home": "internacional",
+      "away": "vitoria",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-11-22T18:00:00+00:00"
+    },
+    {
+      "round": 36,
+      "home": "fluminense",
+      "away": "mirassol",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-11-22T18:00:00+00:00"
+    },
+    {
+      "round": 36,
+      "home": "chapecoense",
+      "away": "cruzeiro",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-11-22T18:00:00+00:00"
+    },
+    {
+      "round": 36,
+      "home": "botafogo",
+      "away": "sao-paulo",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-11-22T18:00:00+00:00"
+    },
+    {
+      "round": 36,
+      "home": "bahia",
+      "away": "coritiba",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-11-22T18:00:00+00:00"
+    },
+    {
+      "round": 36,
+      "home": "atletico-mineiro",
+      "away": "corinthians",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-11-22T18:00:00+00:00"
+    },
+    {
+      "round": 36,
+      "home": "athletico",
+      "away": "remo",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-11-22T18:00:00+00:00"
+    },
+    {
+      "round": 37,
+      "home": "vitoria",
+      "away": "santos",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-11-29T18:00:00+00:00"
+    },
+    {
+      "round": 37,
+      "home": "sao-paulo",
+      "away": "remo",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-11-29T18:00:00+00:00"
+    },
+    {
+      "round": 37,
+      "home": "mirassol",
+      "away": "athletico",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-11-29T18:00:00+00:00"
+    },
+    {
+      "round": 37,
+      "home": "internacional",
+      "away": "red-bull-bragantino",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-11-29T18:00:00+00:00"
+    },
+    {
+      "round": 37,
+      "home": "fluminense",
+      "away": "cruzeiro",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-11-29T18:00:00+00:00"
+    },
+    {
+      "round": 37,
+      "home": "coritiba",
+      "away": "flamengo",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-11-29T18:00:00+00:00"
+    },
+    {
+      "round": 37,
+      "home": "corinthians",
+      "away": "gremio",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-11-29T18:00:00+00:00"
+    },
+    {
+      "round": 37,
+      "home": "chapecoense",
+      "away": "palmeiras",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-11-29T18:00:00+00:00"
+    },
+    {
+      "round": 37,
+      "home": "botafogo",
+      "away": "bahia",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-11-29T18:00:00+00:00"
+    },
+    {
+      "round": 37,
+      "home": "atletico-mineiro",
+      "away": "vasco-da-gama",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-11-29T18:00:00+00:00"
+    },
+    {
+      "round": 38,
+      "home": "vasco-da-gama",
+      "away": "vitoria",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-12-02T18:00:00+00:00"
+    },
+    {
+      "round": 38,
+      "home": "santos",
+      "away": "botafogo",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-12-02T18:00:00+00:00"
+    },
+    {
+      "round": 38,
+      "home": "remo",
+      "away": "corinthians",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-12-02T18:00:00+00:00"
+    },
+    {
+      "round": 38,
+      "home": "red-bull-bragantino",
+      "away": "fluminense",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-12-02T18:00:00+00:00"
+    },
+    {
+      "round": 38,
+      "home": "palmeiras",
+      "away": "coritiba",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-12-02T18:00:00+00:00"
+    },
+    {
+      "round": 38,
+      "home": "gremio",
+      "away": "mirassol",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-12-02T18:00:00+00:00"
+    },
+    {
+      "round": 38,
+      "home": "flamengo",
+      "away": "chapecoense",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-12-02T18:00:00+00:00"
+    },
+    {
+      "round": 38,
+      "home": "cruzeiro",
+      "away": "internacional",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-12-02T18:00:00+00:00"
+    },
+    {
+      "round": 38,
+      "home": "bahia",
+      "away": "atletico-mineiro",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-12-02T18:00:00+00:00"
+    },
+    {
+      "round": 38,
+      "home": "athletico",
+      "away": "sao-paulo",
+      "homeGoals": null,
+      "awayGoals": null,
+      "finished": false,
+      "status": "notstarted",
+      "dateTime": "2026-12-02T18:00:00+00:00"
+    }
+  ],
+  "source": {
+    "provider": "bzzoiro",
+    "url": "https://sports.bzzoiro.com/api/v2/",
+    "league": "Brasileirão Serie A",
+    "season": "Brasileiro Serie A 2026"
+  }
+}
