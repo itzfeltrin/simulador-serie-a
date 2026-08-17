@@ -1,0 +1,88 @@
+export function StandingsTable({ standings, compare }) {
+  return (
+    <table className="standings">
+      <thead>
+        <tr>
+          <th className="col-pos">#</th>
+          <th className="col-club">Clube</th>
+          <th title="Pontos">P</th>
+          <th title="Jogos">J</th>
+          <th title="Vitórias">V</th>
+          <th title="Empates">E</th>
+          <th title="Derrotas">D</th>
+          <th title="Gols pró">GP</th>
+          <th title="Gols contra">GC</th>
+          <th title="Saldo de gols">SG</th>
+        </tr>
+      </thead>
+      <tbody>
+        {standings.map((team, index) => {
+          const position = index + 1;
+          const real = compare?.byId[team.id];
+          return (
+            <tr key={team.id} className={zoneClass(index)}>
+              <td className="col-pos">
+                {position}
+                <Diff simValue={position} realValue={real?.position} invert />
+              </td>
+              <td className="col-club">{team.name}</td>
+              <td>
+                <strong>{team.pts}</strong>
+              </td>
+              <td>{team.j}</td>
+              <td>
+                {team.v}
+                <Diff simValue={team.v} realValue={real?.v} />
+              </td>
+              <td>
+                {team.d}
+                <Diff simValue={team.d} realValue={real?.d} />
+              </td>
+              <td>
+                {team.l}
+                <Diff simValue={team.l} realValue={real?.l} invert />
+              </td>
+              <td>
+                {team.gf}
+                <Diff simValue={team.gf} realValue={real?.gf} />
+              </td>
+              <td>
+                {team.ga}
+                <Diff simValue={team.ga} realValue={real?.ga} invert />
+              </td>
+              <td>
+                {team.gd > 0 ? `+${team.gd}` : team.gd}
+                <Diff simValue={team.gd} realValue={real?.gd} />
+              </td>
+            </tr>
+          );
+        })}
+      </tbody>
+    </table>
+  );
+}
+
+// Mostra, à direita do valor da tabela simulada, uma seta + o valor real
+// correspondente (mesma cor, fonte menor): ▲ quando o real é maior, ▼ quando
+// é menor (nada quando são iguais ou não há dado de comparação). `invert`
+// marca colunas onde um valor real maior é ruim pro time (colocação,
+// derrotas, gols contra) — nessas, ▲ fica vermelho e ▼ verde.
+function Diff({ simValue, realValue, invert = false }) {
+  if (realValue === undefined || realValue === null || realValue === simValue) return null;
+  const realIsBigger = realValue > simValue;
+  const isGood = invert ? !realIsBigger : realIsBigger;
+  return (
+    <span className={`diff-indicator ${isGood ? 'diff-good' : 'diff-bad'}`} title="Valor na tabela real">
+      {realIsBigger ? '▲' : '▼'}
+      {realValue}
+    </span>
+  );
+}
+
+function zoneClass(index) {
+  if (index < 4) return 'zone-libertadores';
+  if (index < 6) return 'zone-libertadores-pre';
+  if (index < 12) return 'zone-sula';
+  if (index > 15) return 'zone-rebaixamento';
+  return '';
+}

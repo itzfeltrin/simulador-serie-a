@@ -1,16 +1,43 @@
-# React + Vite
+# Simulador Brasileirão Série A
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+App Next.js full-stack pra simular os jogos que faltam do Brasileirão Série A: cada usuário cria conta, faz seus próprios palpites por rodada e acompanha o impacto na classificação (tabela real vs. "minha simulação").
 
-Currently, two official plugins are available:
+## Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Next.js** (App Router)
+- **SQLite via [Turso](https://turso.tech)** (`@libsql/client`) — em dev local, cai automaticamente pra um arquivo `local.db` sem precisar de conta nenhuma
+- Auth própria e simples: senha com `crypto.scrypt` (nativo do Node), sessão em cookie `httpOnly` guardada numa tabela `sessions`
+- Dados da temporada (times, jogos, placares) vêm da [BSD Sports API](https://sports.bzzoiro.com/docs/guides/league-page/), buscados em build-time pelo script `scripts/generate-data.mjs`
 
-## React Compiler
+## Rodando localmente
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+npm install
+cp .env.example .env   # se existir; senão crie um .env com BZZOIRO_API_TOKEN=...
+npm run fetch-data      # gera data/season.json com os dados reais da temporada
+npm run dev
+```
 
-## Expanding the Oxlint configuration
+Sem `TURSO_DATABASE_URL`/`TURSO_AUTH_TOKEN` no `.env`, o app usa um arquivo `local.db` na raiz do projeto (SQLite local, criado automaticamente na primeira requisição).
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Deploy (Vercel + Turso)
+
+1. Crie um banco no Turso:
+   ```bash
+   turso db create serie-a-simulador
+   turso db show serie-a-simulador --url      # -> TURSO_DATABASE_URL
+   turso db tokens create serie-a-simulador   # -> TURSO_AUTH_TOKEN
+   ```
+2. No painel da Vercel, importe o repositório e configure as variáveis de ambiente:
+   - `BZZOIRO_API_TOKEN`
+   - `TURSO_DATABASE_URL`
+   - `TURSO_AUTH_TOKEN`
+3. Deploy. As tabelas (`users`, `sessions`, `predictions`) são criadas automaticamente na primeira requisição (`lib/db.js`).
+4. Pra atualizar os resultados/rodadas, rode `npm run fetch-data` localmente e commite o `data/season.json` gerado (ou rode o script num cron/CI, se preferir automatizar).
+
+## Scripts
+
+- `npm run dev` — servidor de desenvolvimento
+- `npm run build` / `npm run start` — build e start de produção
+- `npm run fetch-data` — atualiza `data/season.json` com os dados reais mais recentes
+- `npm run lint` — oxlint

@@ -63,7 +63,7 @@ for (const e of events) {
   teamNameById.set(e.home_team_id, e.home_team);
   teamNameById.set(e.away_team_id, e.away_team);
 }
-const teams = [...teamNameById.entries()].map(([teamId, name]) => ({
+const teams = [...teamNameById.values()].map((name) => ({
   id: slugify(name),
   name,
 }));
@@ -93,7 +93,7 @@ for (let round = 1; round <= totalRounds; round++) {
 }
 
 writeFileSync(
-  new URL('../src/data/season.json', import.meta.url),
+  new URL('../data/season.json', import.meta.url),
   JSON.stringify(
     {
       teams,
