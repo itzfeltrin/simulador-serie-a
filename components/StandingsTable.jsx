@@ -62,19 +62,23 @@ export function StandingsTable({ standings, compare }) {
   );
 }
 
-// Mostra, à direita do valor da tabela simulada, uma seta + o valor real
-// correspondente (mesma cor, fonte menor): ▲ quando o real é maior, ▼ quando
-// é menor (nada quando são iguais ou não há dado de comparação). `invert`
-// marca colunas onde um valor real maior é ruim pro time (colocação,
-// derrotas, gols contra) — nessas, ▲ fica vermelho e ▼ verde.
+// Mostra, à direita do valor da tabela simulada, uma seta + a diferença pro
+// valor real correspondente (mesma cor, fonte menor): ▲ quando o real é
+// maior, ▼ quando é menor (nada quando são iguais ou não há dado de
+// comparação). `invert` marca colunas onde um valor real maior é ruim pro
+// time (colocação, derrotas, gols contra) — nessas, ▲ fica vermelho e ▼ verde.
 function Diff({ simValue, realValue, invert = false }) {
   if (realValue === undefined || realValue === null || realValue === simValue) return null;
   const realIsBigger = realValue > simValue;
   const isGood = invert ? !realIsBigger : realIsBigger;
+  const diff = Math.abs(realValue - simValue);
   return (
-    <span className={`diff-indicator ${isGood ? 'diff-good' : 'diff-bad'}`} title="Valor na tabela real">
+    <span
+      className={`diff-indicator ${isGood ? 'diff-good' : 'diff-bad'}`}
+      title={`Na tabela real: ${realValue}`}
+    >
       {realIsBigger ? '▲' : '▼'}
-      {realValue}
+      {diff}
     </span>
   );
 }
