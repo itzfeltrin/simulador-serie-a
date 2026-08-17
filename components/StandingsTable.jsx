@@ -1,3 +1,5 @@
+import { motion } from 'motion/react';
+
 export function StandingsTable({ standings, compare, zones }) {
   return (
     <table className="standings">
@@ -20,7 +22,13 @@ export function StandingsTable({ standings, compare, zones }) {
           const position = index + 1;
           const real = compare?.byId[team.id];
           return (
-            <tr key={team.id} className={zoneClass(position, zones)}>
+            <motion.tr
+              key={team.id}
+              layout
+              layoutId={team.id}
+              transition={{ type: 'spring', stiffness: 400, damping: 35 }}
+              className={zoneClass(position, zones)}
+            >
               <td className="col-pos">
                 {position}
                 <Diff simValue={position} realValue={real?.position} invert />
@@ -54,7 +62,7 @@ export function StandingsTable({ standings, compare, zones }) {
                 {team.gd > 0 ? `+${team.gd}` : team.gd}
                 <Diff simValue={team.gd} realValue={real?.gd} />
               </td>
-            </tr>
+            </motion.tr>
           );
         })}
       </tbody>
