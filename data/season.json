@@ -2378,10 +2378,10 @@
       "round": 23,
       "home": "internacional",
       "away": "remo",
-      "homeGoals": null,
-      "awayGoals": null,
-      "finished": false,
-      "status": "notstarted",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "finished": true,
+      "status": "finished",
       "dateTime": "2026-08-17T23:00:00+00:00"
     },
     {
