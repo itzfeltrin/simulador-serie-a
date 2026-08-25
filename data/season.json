@@ -2478,10 +2478,10 @@
       "round": 24,
       "home": "botafogo",
       "away": "athletico",
-      "homeGoals": null,
-      "awayGoals": null,
-      "finished": false,
-      "status": "notstarted",
+      "homeGoals": 2,
+      "awayGoals": 3,
+      "finished": true,
+      "status": "finished",
       "dateTime": "2026-08-24T23:00:00+00:00"
     },
     {
